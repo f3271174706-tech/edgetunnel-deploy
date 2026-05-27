@@ -1,0 +1,10 @@
+name = "edgetunnel"
+pages_build_output_dir = "."
+
+[vars]
+ADMIN = "88888888"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "d7976fc72cfc46e69fcafbcc2533fcaf"
+preview_id = "cfc8edcc6787491dafa3cad86647af64"
